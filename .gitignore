@@ -1,0 +1,9 @@
+node_modules/
+.next/
+.env*
+!.env.example
+output/
+*.tsbuildinfo
+.playwright-cli/
+.vercel/
+.npm-cache/
